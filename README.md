@@ -28,7 +28,7 @@ My work spans cross-platform applications, local AI infrastructure, deterministi
 * Coordinated technicians responsible for account management, system access, hardware troubleshooting, and field IT support.
 * Worked with systems where reliability, limited connectivity, and operational continuity were primary constraints.
 
-## Selected Projects
+## Public Projects
 
 | Project                                                                                           | Description                                                                                                                     | Status    |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------- |
