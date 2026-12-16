@@ -32,6 +32,7 @@ My work spans cross-platform applications, local AI infrastructure, deterministi
 
 | Project                                                                                           | Description                                                                                                                     | Status    |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| [Docker Phonon TTS](https://github.com/nemo404PDX/docker-phonon-tts) | Local, CPU-only OpenAI-compatible Phonon speech endpoint. | Active |
 | [RSS Widget - macOS](https://github.com/nemo404PDX/rss-widget-macos) | A native macOS desktop widget for your own RSS and Atom feeds. | Active |
 | [Hermes Xcode ACP Bridge](https://github.com/nemo404PDX/hermes-xcode-acp-bridge) | A lightweight Agent Client Protocol (ACP) bridge that runs Hermes Agent in Xcode and keeps edit approvals in your hands. | Active |
 | [Backslash](https://github.com/nemo404PDX/backslash-terminal) | Backslash is a Windows-focused fork of Microsoft Windows Terminal, adding profile tools and optional CRT styling to its tabs, panes and terminal foundation. | Active |
@@ -50,4 +51,4 @@ Currently developing cross-platform software, deterministic tools, and AI-assist
 Open to software development, technical integration, automation, and systems-oriented opportunities.
 
 ---
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=nemo404PDX&layout=compact&langs_count=61&theme=dark_github)](https://github.com/nemo404PDX?tab=repositories)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=nemo404PDX&layout=compact&langs_count=80&theme=dark_github)](https://github.com/nemo404PDX?tab=repositories)
