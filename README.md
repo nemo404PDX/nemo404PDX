@@ -34,8 +34,8 @@ My work spans cross-platform applications, local AI infrastructure, deterministi
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | [Docker Phonon TTS](https://github.com/nemo404PDX/docker-phonon-tts) | Local, CPU-only OpenAI-compatible Phonon speech endpoint. | Active |
 | [RSS Widget - macOS](https://github.com/nemo404PDX/rss-widget-macos) | A native macOS desktop widget for your own RSS and Atom feeds. | Active |
-| [Hermes Xcode ACP Bridge](https://github.com/nemo404PDX/hermes-xcode-acp-bridge) | A lightweight Agent Client Protocol (ACP) bridge that runs Hermes Agent in Xcode and keeps edit approvals in your hands. | Active |
-| [Backslash](https://github.com/nemo404PDX/backslash-terminal) | Backslash is a Windows-focused fork of Microsoft Windows Terminal, adding profile tools and optional CRT styling to its tabs, panes and terminal foundation. | Active |
+| [Hermes Xcode ACP Bridge](https://github.com/nemo404PDX/hermes-xcode-acp-bridge) | A lightweight Agent Client Protocol (ACP) bridge that runs Hermes Agent in Xcode. | Active |
+| [Backslash](https://github.com/nemo404PDX/backslash-terminal) | Backslash is a Windows-focused fork of Microsoft Windows Terminal, adding profile tools and CRT stylings. | Active |
 | [Docker Pocket TTS](https://github.com/nemo404PDX/docker-pocket-tts) | A self-hosted, OpenAI-compatible TTS server built on Kyutai Pocket TTS. | Active |
 | [Apollo AI → LM Studio Proxy](https://github.com/nemo404PDX/ApolloAiLmStudioProxy) | Flask middleware connecting an iOS AI client to local LLM inference through an OpenAI-compatible interface and remote tunneling | Active |
 | [Edge SpeechOneCore Eva Injection](https://github.com/nemo404PDX/MicrosoftEdge-SpeechOneCore-Eva) | Windows Registry integration exposing the Eva OneCore TTS voice to Microsoft Edge Read Aloud | Reference |
